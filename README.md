@@ -2,6 +2,9 @@
 
 **A from-scratch GameCube emulator for the PlayStation 3.** Work in progress, built in the open, currently stuck on one very specific problem (see "Help wanted" — that's the honest reason this repo is public already).
 
+
+**Snapshot:** the current source snapshot is attached to the [wip-2026-12-08 release](https://github.com/thegrimminventor-pixel/dolphincell/releases/tag/wip-2026-12-08) — downloads there are counted, so grabbing it that way tells us someone came by.
+
 DolphinCell is an original implementation: a Gekko CPU interpreter, the GameCube's hardware blocks (PI/MI, DSP, AI, EXI, SI, DI/DVD, VI, GX), a PS3-native front end built with PSL1GHT, and a JavaScript twin of the core that we use as a cross-checking lab. Dolphin (the emulator) is used as a *semantic reference* — behaviour is transcribed from its documented semantics and from hardware documentation, never vendored.
 
 No game or Nintendo bytes live in this tree. Test images are supplied locally and never shipped.
