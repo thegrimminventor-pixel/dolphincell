@@ -1,3 +1,19 @@
+# DolphinCell — GameCube emulator for PS3 (WIP, built from scratch)
+
+![Animal Crossing snowy town rendering in DolphinCell](docs/snowy-town.png)
+
+A GameCube emulator for PS3 built from scratch: Gekko interpreter, DOL loader, GX/DSP/device models, PS3-native C via PSL1GHT.
+
+Honest state: interpreter, so slow — menus and scenes, not full-speed play yet.
+- Animal Crossing: title, K.K. intro, train, town proper — snowy town in natural color
+- Metroid Prime: main menu, intro crawl, cinema drawing
+- Memory card format/save working in-game
+- Verified in RPCS3 before real hardware; dynarec path in progress, native exec behind a hardware arm
+
+No license decided yet; WIP snapshots are for looking, not redistributing. No game/Nintendo bytes in source.
+
+---
+
 # DolphinCell
 
 **A from-scratch GameCube emulator for the PlayStation 3.** Work in progress, built in the open, currently stuck on one very specific problem (see "Help wanted" — that's the honest reason this repo is public already).
